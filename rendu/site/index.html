@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoPulse: know your next car days</title>
+<meta name="description" content="EcoPulse predicts your next 7 days of driving on your own device and shows the day where leaving the car saves the most CO₂.">
+<meta name="theme-color" content="#24583a">
+<link rel="icon" type="image/svg+xml" href="app/favicon.svg">
+<style>
+:root { color-scheme: light dark; --bg:#f2f0e9; --card:#fffdf8; --ink:#1b1f19; --muted:#575f54; --line:#d5d1c4; --accent:#24583a; --accent-ink:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141712; --card:#1c211a; --ink:#edf0e6; --muted:#a5ad9f; --line:#333a2f; --accent:#8cc09a; --accent-ink:#0c1710; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--accent); }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.2rem, 5.6vw, 3.7rem); font-weight: 750; }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0; max-width: 60ch; }
+.muted { color: var(--muted); }
+.small { font-size: 0.9rem; }
+.brand { display: flex; align-items: center; gap: 10px; padding: 22px 0; font-weight: 750; font-size: 1.15rem; }
+.brand img { width: 32px; height: 32px; display: block; }
+.hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; padding: 24px 0 72px; }
+.hero > div { display: grid; gap: 22px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 12px; border: 1.5px solid var(--accent); font-weight: 650; text-decoration: none; color: var(--accent); }
+.btn.main { background: var(--accent); color: var(--accent-ink); }
+.btn:hover { text-decoration: underline; text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 12px; }
+.phone { justify-self: center; width: min(300px, 78vw); border: 9px solid #1b1f19; border-radius: 38px; overflow: hidden; background: #f2f0e9; }
+.phone img { display: block; width: 100%; height: auto; }
+section { border-top: 1px solid var(--line); padding: 56px 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.two > div, .stack { display: grid; gap: 16px; align-content: start; }
+.shot { width: 100%; max-width: 460px; height: auto; border-radius: 16px; border: 1px solid var(--line); display: block; }
+ol { margin: 0; padding-left: 1.3em; display: grid; gap: 10px; }
+code { font-size: 0.82rem; overflow-wrap: anywhere; }
+.folds { display: grid; padding: 24px 0; }
+details { border-bottom: 1px solid var(--line); }
+details:last-child { border-bottom: 0; }
+summary { cursor: pointer; padding: 16px 0; font-weight: 650; }
+summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+details p { padding-bottom: 16px; color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding: 28px 0 56px; display: grid; gap: 8px; }
+@media (max-width: 760px) { .hero, .two { grid-template-columns: 1fr; gap: 40px; } .hero { padding-bottom: 56px; } .actions .btn { flex: 1 1 100%; justify-content: center; } section { padding: 44px 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand"><img src="app/favicon.svg" alt="">EcoPulse</header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Know your next car days before you drive them.</h1>
+        <p>EcoPulse guesses which days you will take the car this week, and shows the best day to leave it at home.</p>
+        <div class="actions">
+          <a class="btn main" href="app/?demo">Try it in your browser</a>
+          <a class="btn" href="EcoPulse.apk" download>Download for Android (83 MB)</a>
+        </div>
+        <p class="small muted">The demo uses made-up trips. No account needed.</p>
+      </div>
+      <div class="phone"><img src="img/next-7-days.webp" width="720" height="1473" alt="EcoPulse on Android: chance of driving for each of the next 7 days, with Monday marked as the best day to act."></div>
+    </div>
+
+    <section class="two">
+      <div>
+        <h2>On Android, it sees your trips</h2>
+        <p>Leave home and it asks where you are going. Arrive, and the trip is counted. In the browser, you add trips by hand.</p>
+      </div>
+      <img class="shot" src="img/notification.webp" width="880" height="320" alt="Android notification: Are you going to work? Leaving home detected. Buttons: Yes, by car; Walk; Other.">
+    </section>
+
+    <section class="two">
+      <div>
+        <h2>Install the Android app</h2>
+        <p>Needs Android 8 or newer.</p>
+      </div>
+      <ol>
+        <li><a href="EcoPulse.apk" download>Download EcoPulse.apk</a> on your phone and open it.</li>
+        <li>Android will warn you, because the app is not on Google Play. Allow the install.</li>
+        <li>Open EcoPulse and press “Try the demo”.</li>
+      </ol>
+    </section>
+
+    <section class="folds">
+      <details>
+        <summary>Can I trust the prediction?</summary>
+        <p>It makes mistakes. On 53 drivers it did not know, it was off by 1.2 days a week on average. Saying “same as last week” is off by 1.5 days, and your usual habit for each weekday by 1.3 days, almost as good as the AI. It learned from cars in one US city.</p>
+      </details>
+      <details>
+        <summary>Where does my data go?</summary>
+        <p>Your trips stay on your device. Maps, routes, fuel prices and nearby animals need some places to be sent to outside services. The app lists them in Settings.</p>
+      </details>
+      <details>
+        <summary>About the Android file</summary>
+        <p>This is a test version. It was checked on an Android 16 emulator, not on a real phone.</p>
+        <p>SHA-256: <code>66816726d31ae986f11f03c54a91122667187c8babdcd1a0562244a4a54ab4c4</code></p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="small muted">
+    <p>Made for AI for Humanity 2026, Sustainability track. A student chose the problem, the features and the rules; AI coding agents wrote the code.</p>
+    <p>Trip data: Vehicle Energy Dataset, Apache 2.0.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+app/node_modules/
+app/dist/
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+app/android/capacitor-cordova-android-plugins/build/
+*.log
+__pycache__/
+# Archives VED brutes (176 Mo, téléchargées par ia/fetch_trips.py)
+ia/raw/ved/
+.DS_Store

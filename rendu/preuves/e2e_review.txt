@@ -1,0 +1,10 @@
+ERRORS: none
+ISSUES: 8
+ - small-fr-light-settings: small targets INPUT 20x20
+ - small-fr-dark-settings: small targets INPUT 20x20
+ - small-en-light-settings: small targets INPUT 20x20
+ - small-en-dark-settings: small targets INPUT 20x20
+ - large-fr-light-settings: small targets INPUT 20x20
+ - large-fr-dark-settings: small targets INPUT 20x20
+ - large-en-light-settings: small targets INPUT 20x20
+ - large-en-dark-settings: small targets INPUT 20x20

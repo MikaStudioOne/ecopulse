@@ -1,0 +1,15 @@
+TRIPS_HAS_BASE true CO2_DAY 4,64
+SIM_ALERT true
+MAP_ROUTE true MAP_STATION true
+MAP_STATION_LINE Gain net : 2,20
+WORLD_PRED true true
+WORLD_SENTENCE En 2025, en France, un habitant a émis 3,83 t de CO₂. Notre modèle prévoyait 4,15 t : c’est un peu mieux que prévu.
+NATURE true true
+NEWS true true
+SETTINGS true false
+EN_TEXT true true
+ERRORS []
+FAILED_COUNT 1
+FAILED [
+ "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-carburants-quotidien/records?where=within :: net::ERR_ABORTED"
+]

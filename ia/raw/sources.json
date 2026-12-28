@@ -1,0 +1,35 @@
+{
+  "co2.csv": {
+    "label": "Our World in Data — CO₂ par habitant (emissions_total_per_capita)",
+    "page": "https://ourworldindata.org/grapher/co2-emissions-per-capita",
+    "url": "https://ourworldindata.org/grapher/co2-emissions-per-capita.csv?v=1&csvType=full&useColumnShortNames=true",
+    "fetched_at": "2026-12-23T22:53:53+00:00",
+    "status": "downloaded",
+    "bytes": 823234,
+    "rows": 27238,
+    "sha256": "e1a251c7e3b58af57468a98da3e41de66ae10fc96ff0b31f94337ccf438c941a",
+    "backup": "data/backup/co2.csv"
+  },
+  "energy.csv": {
+    "label": "Our World in Data — énergie par habitant (total_energy_supply_per_capita_kwh)",
+    "page": "https://ourworldindata.org/grapher/per-capita-energy-use",
+    "url": "https://ourworldindata.org/grapher/per-capita-energy-use.csv?v=1&csvType=full&useColumnShortNames=true",
+    "fetched_at": "2026-12-23T22:53:53+00:00",
+    "status": "downloaded",
+    "bytes": 328044,
+    "rows": 11281,
+    "sha256": "bce974e7096f4206140943a9253d54390d49600e8f8c86ea2e20ab9bdc88a8fb",
+    "backup": "data/backup/energy.csv"
+  },
+  "fuel_daily.csv": {
+    "label": "data.gouv.fr — Prix moyens quotidiens des carburants, France entière (depuis 2007)",
+    "page": "https://www.data.gouv.fr/fr/datasets/prix-moyens-quotidiens-des-carburants-par-departement-france-depuis-2007/",
+    "url": "https://static.data.gouv.fr/resources/prix-moyens-quotidiens-des-carburants-par-departement-france-depuis-2007/024ec307-dd27-44a6-a8ee-d4e10043ffe6/20261223-051258/prix-quotidiens-france.csv",
+    "fetched_at": "2026-12-23T22:53:54+00:00",
+    "status": "downloaded",
+    "bytes": 4586052,
+    "rows": 118235,
+    "sha256": "ebc9c60bae899e989f955373feec25e1952d22bfba2ae40368cf83ba6a8af547",
+    "backup": "data/backup/fuel_daily.csv"
+  }
+}

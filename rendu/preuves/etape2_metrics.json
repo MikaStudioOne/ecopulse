@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-12-23T22:58:04+00:00",
+  "source": "Our World in Data, CO₂ par habitant (emissions_total_per_capita), 218 pays, 1750–2025",
+  "samples": {
+    "train": 7109,
+    "validation": 1070,
+    "test": 2158,
+    "train_range": [
+      1975,
+      2010
+    ],
+    "val_range": [
+      2011,
+      2015
+    ],
+    "test_range": [
+      2016,
+      2025
+    ],
+    "excluded_below": 0.05
+  },
+  "protocol": {
+    "features": 13,
+    "hidden_grid": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "epochs": 600,
+    "learning_rate": 0.008,
+    "seeds": 5,
+    "activation": "tanh",
+    "loss": "MSE",
+    "target_clip": 0.25,
+    "feature_clip": 0.5,
+    "selection": "taille choisie sur la validation (MAE vs persistance), pas sur le test"
+  },
+  "size_table": [
+    {
+      "hidden": 4,
+      "params_per_net": 61,
+      "params_ensemble": 305,
+      "val_mae": 0.6789,
+      "val_gain_pct": -7.39,
+      "test_mae": 0.634,
+      "test_gain_pct": -7.44,
+      "seconds": 2.4
+    },
+    {
+      "hidden": 8,
+      "params_per_net": 121,
+      "params_ensemble": 605,
+      "val_mae": 0.673,
+      "val_gain_pct": -8.2,
+      "test_mae": 0.6266,
+      "test_gain_pct": -8.51,
+      "seconds": 3.0
+    },
+    {
+      "hidden": 16,
+      "params_per_net": 241,
+      "params_ensemble": 1205,
+      "val_mae": 0.6748,
+      "val_gain_pct": -7.95,
+      "test_mae": 0.6313,
+      "test_gain_pct": -7.83,
+      "seconds": 5.2
+    },
+    {
+      "hidden": 32,
+      "params_per_net": 481,
+      "params_ensemble": 2405,
+      "val_mae": 0.6876,
+      "val_gain_pct": -6.2,
+      "test_mae": 0.6338,
+      "test_gain_pct": -7.46,
+      "seconds": 9.9
+    },
+    {
+      "hidden": 64,
+      "params_per_net": 961,
+      "params_ensemble": 4805,
+      "val_mae": 0.7135,
+      "val_gain_pct": -2.68,
+      "test_mae": 0.6537,
+      "test_gain_pct": -4.55,
+      "seconds": 20.0
+    },
+    {
+      "hidden": 128,
+      "params_per_net": 1921,
+      "params_ensemble": 9605,
+      "val_mae": 0.7485,
+      "val_gain_pct": 2.1,
+      "test_mae": 0.6579,
+      "test_gain_pct": -3.95,
+      "seconds": 40.7
+    }
+  ],
+  "chosen_hidden": 8,
+  "proof": {
+    "val_mae": 0.673,
+    "val_persistence_mae": 0.7331,
+    "val_gain_pct": -8.2,
+    "test_mae": 0.6266,
+    "test_persistence_mae": 0.6849,
+    "test_gain_pct": -8.51,
+    "interval_k": 0.6658,
+    "interval_sigma": 1.5431,
+    "val_coverage": 0.8,
+    "test_coverage": 0.8429
+  },
+  "baselines": {
+    "linear_regression_val_gain_pct": 1.99,
+    "linear_regression_test_gain_pct": 2.34,
+    "trend_val_gain_pct": 60.57,
+    "trend_test_gain_pct": 51.79
+  },
+  "examples": {
+    "France": {
+      "proof_2025": {
+        "country": "France",
+        "feature_year": 2020,
+        "current": 4.271,
+        "predicted": 4.151,
+        "low": 3.124,
+        "high": 5.178
+      },
+      "final_2030": {
+        "country": "France",
+        "feature_year": 2025,
+        "current": 3.831,
+        "predicted": 3.715,
+        "low": 2.687,
+        "high": 4.742
+      },
+      "actual_2025": 3.831121
+    },
+    "Germany": {
+      "proof_2025": {
+        "country": "Germany",
+        "feature_year": 2020,
+        "current": 7.733,
+        "predicted": 7.283,
+        "low": 6.256,
+        "high": 8.31
+      },
+      "final_2030": {
+        "country": "Germany",
+        "feature_year": 2025,
+        "current": 6.821,
+        "predicted": 6.478,
+        "low": 5.451,
+        "high": 7.505
+      },
+      "actual_2025": 6.820877
+    },
+    "United States": {
+      "proof_2025": {
+        "country": "United States",
+        "feature_year": 2020,
+        "current": 13.828,
+        "predicted": 13.219,
+        "low": 12.192,
+        "high": 14.247
+      },
+      "final_2030": {
+        "country": "United States",
+        "feature_year": 2025,
+        "current": 14.5,
+        "predicted": 13.593,
+        "low": 12.566,
+        "high": 14.621
+      },
+      "actual_2025": 14.500179
+    }
+  },
+  "fuel": {
+    "source": "data.gouv.fr — Prix moyens quotidiens des carburants, France entière (depuis 2007)",
+    "url": "https://static.data.gouv.fr/resources/prix-moyens-quotidiens-des-carburants-par-departement-france-depuis-2007/024ec307-dd27-44a6-a8ee-d4e10043ffe6/20261223-051258/prix-quotidiens-france.csv",
+    "weeks": 260,
+    "range": [
+      "2022-01-03",
+      "2026-12-21"
+    ],
+    "models": {
+      "e10": {
+        "coef": [
+          0.369155,
+          -0.11365,
+          -0.035078,
+          -0.238477,
+          -0.035586,
+          0.082389,
+          0.1289,
+          -0.041187
+        ],
+        "mae_cents": 1.901,
+        "persistence_mae_cents": 2.529,
+        "gain_pct": -24.82,
+        "test_weeks": 52,
+        "last_week": "2026-12-21",
+        "last_price": 1.8822,
+        "next_change_cents": 0.02,
+        "direction": "up"
+      },
+      "gazole": {
+        "coef": [
+          0.256666,
+          -0.069674,
+          -0.054902,
+          -0.262737,
+          -0.016859,
+          0.150909,
+          0.0496,
+          -0.057953
+        ],
+        "mae_cents": 4.062,
+        "persistence_mae_cents": 4.475,
+        "gain_pct": -9.21,
+        "test_weeks": 52,
+        "last_week": "2026-12-21",
+        "last_price": 1.9236,
+        "next_change_cents": 0.37,
+        "direction": "up"
+      }
+    }
+  },
+  "equivalence_20_countries": 40,
+  "duration_seconds": 85.8
+}

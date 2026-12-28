@@ -1,0 +1,8 @@
+ADD_TRIP true true beforeCo2 4,64
+SIM_ALERT true true
+TIP_TRIED true
+US_WORLD true true
+NEWS_FILTER 10 -> 9
+SETTINGS_SAVED true
+STATE trips 2 tips carpool2 fuelPrice 1.99 budget 75
+ERRORS none

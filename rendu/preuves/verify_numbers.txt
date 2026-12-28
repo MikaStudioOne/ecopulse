@@ -1,0 +1,29 @@
+validation: n=1070 MAE=0.6730 persistance=0.7331 gain=-8.20%
+OK   validation mae got 0.673 expected 0.673
+OK   validation persistance got 0.7331 expected 0.7331
+OK   validation gain % got -8.2012 expected -8.2
+test: n=2158 MAE=0.6266 persistance=0.6849 gain=-8.51%
+OK   test mae got 0.6266 expected 0.6266
+OK   test persistance got 0.6849 expected 0.6849
+OK   test gain % got -8.5072 expected -8.51
+test coverage 81.42%
+OK   test coverage got 0.8142 expected 0.8142
+OK   règle simple, gain test % got -6.727 expected -6.73
+OK   trajets, voitures entraînement got 150 expected 150
+OK   trajets, voitures test got 53 expected 53
+OK   trajets, erreur par semaine got 1.2453 expected 1.2453
+OK   trajets, gain contre same_as_last_week % got -15.6 expected -15.641511990245217
+OK   trajets, gain contre same_weekday_habit % got -3.0 expected -2.9762368523568394
+OK   fuel e10 MAE got 1.9013 expected 1.901
+OK   fuel e10 persistance got 2.529 expected 2.529
+OK   fuel e10 gain % got -24.8232 expected -24.82
+OK   fuel gazole MAE got 4.0625 expected 4.062
+OK   fuel gazole persistance got 4.4748 expected 4.475
+OK   fuel gazole gain % got -9.2145 expected -9.21
+exemple: jours janvier 16 jours année 183
+OK   1 A/R got (24, 1.4, 2.6, 3.1) expected (24, 1.4, 2.6, 3.1)
+OK   semaine got (96, 5.5, 10, 12) expected (96, 5.5, 10, 12)
+OK   janvier got (384, 22, 41, 49) expected (384, 22, 41, 49)
+OK   année got (4400, 250, 470, 566) expected (4400, 250, 470, 566)
+
+RESULT: ALL OK

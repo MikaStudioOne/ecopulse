@@ -1,0 +1,16 @@
+Exemples : train 7109, validation 1070, test 2158
+  H=  4 val -7.4% test -7.4% (2.4s)
+  H=  8 val -8.2% test -8.5% (3.0s)
+  H= 16 val -7.9% test -7.8% (5.2s)
+  H= 32 val -6.2% test -7.5% (9.9s)
+  H= 64 val -2.7% test -4.5% (20.0s)
+  H=128 val +2.1% test -3.9% (40.7s)
+Taille choisie sur validation : 8 neurones (val -8.20%, test -8.51%)
+Fourchette : k=0.666, sigma=1.543, couverture val 80.0% test 84.3%
+Modèle final : 10337 exemples, H=8
+Carburant e10: MAE 1.90 c vs persistance 2.53 c (-24.8%)
+Carburant gazole: MAE 4.06 c vs persistance 4.47 c (-9.2%)
+France {'proof_2025': {'country': 'France', 'feature_year': 2020, 'current': 4.271, 'predicted': 4.151, 'low': 3.124, 'high': 5.178}, 'final_2030': {'country': 'France', 'feature_year': 2025, 'current': 3.831, 'predicted': 3.715, 'low': 2.687, 'high': 4.742}, 'actual_2025': 3.831121}
+Germany {'proof_2025': {'country': 'Germany', 'feature_year': 2020, 'current': 7.733, 'predicted': 7.283, 'low': 6.256, 'high': 8.31}, 'final_2030': {'country': 'Germany', 'feature_year': 2025, 'current': 6.821, 'predicted': 6.478, 'low': 5.451, 'high': 7.505}, 'actual_2025': 6.820877}
+United States {'proof_2025': {'country': 'United States', 'feature_year': 2020, 'current': 13.828, 'predicted': 13.219, 'low': 12.192, 'high': 14.247}, 'final_2030': {'country': 'United States', 'feature_year': 2025, 'current': 14.5, 'predicted': 13.593, 'low': 12.566, 'high': 14.621}, 'actual_2025': 14.500179}
+Terminé en 85.8s. Modèle exporté vers app/src/data/model.json

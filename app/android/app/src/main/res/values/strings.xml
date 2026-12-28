@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EcoPulse</string>
+    <string name="title_activity_main">EcoPulse</string>
+    <string name="package_name">org.ecopulse.app</string>
+    <string name="custom_url_scheme">org.ecopulse.app</string>
+</resources>

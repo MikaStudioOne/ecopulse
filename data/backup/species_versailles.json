@@ -1,0 +1,184 @@
+{
+ "source": "GBIF — occurrence/search (iucn_red_list_category CR/EN/VU)",
+ "url": "https://api.gbif.org/v1/occurrence/search",
+ "fetched_at": "2026-12-24T17:14:21+00:00",
+ "status": "downloaded",
+ "place": "Versailles (48.8049, 2.1204), rayon ~50 km",
+ "counts": {
+  "CR": 10869,
+  "EN": 7183,
+  "VU": 35998
+ },
+ "species": [
+  {
+   "species": "Anguilla anguilla",
+   "scientificName": "Anguilla anguilla (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "CR",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 5212973
+  },
+  {
+   "species": "Mauremys sinensis",
+   "scientificName": "Mauremys sinensis (Gray, 1834)",
+   "vernacularName": "",
+   "category": "CR",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2443244
+  },
+  {
+   "species": "Vanellus gregarius",
+   "scientificName": "Vanellus gregarius (Pallas, 1771)",
+   "vernacularName": "",
+   "category": "CR",
+   "year": 2025,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 5229138
+  },
+  {
+   "species": "Austropotamobius pallipes",
+   "scientificName": "Austropotamobius pallipes (Lereboullet, 1858)",
+   "vernacularName": "",
+   "category": "EN",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 4312658
+  },
+  {
+   "species": "Oryctolagus cuniculus",
+   "scientificName": "Oryctolagus cuniculus (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "EN",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2436940
+  },
+  {
+   "species": "Potomida littoralis",
+   "scientificName": "Potomida littoralis (Cuvier, 1798)",
+   "vernacularName": "",
+   "category": "EN",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 4559634
+  },
+  {
+   "species": "Aythya ferina",
+   "scientificName": "Aythya ferina (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2498255
+  },
+  {
+   "species": "Cerambyx cerdo",
+   "scientificName": "Cerambyx cerdo Linnaeus, 1758",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 5820507
+  },
+  {
+   "species": "Clangula hyemalis",
+   "scientificName": "Clangula hyemalis (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2498273
+  },
+  {
+   "species": "Eliomys quercinus",
+   "scientificName": "Eliomys quercinus (Linnaeus, 1766)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2439683
+  },
+  {
+   "species": "Pedostrangalia revestita",
+   "scientificName": "Pedostrangalia revestita (Linnaeus, 1767)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 1102048
+  },
+  {
+   "species": "Podiceps auritus",
+   "scientificName": "Podiceps auritus (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2482059
+  },
+  {
+   "species": "Salamandra salamandra",
+   "scientificName": "Salamandra salamandra (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2431776
+  },
+  {
+   "species": "Streptopelia turtur",
+   "scientificName": "Streptopelia turtur (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2495708
+  },
+  {
+   "species": "Syrmaticus reevesii",
+   "scientificName": "Syrmaticus reevesii (J.E.Gray, 1829)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Centre",
+   "taxonKey": 2473477
+  },
+  {
+   "species": "Triturus marmoratus",
+   "scientificName": "Triturus marmoratus (Latreille, 1800)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2431886
+  },
+  {
+   "species": "Vipera aspis",
+   "scientificName": "Vipera aspis (Linnaeus, 1758)",
+   "vernacularName": "",
+   "category": "VU",
+   "year": 2026,
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "stateProvince": "Île-de-France",
+   "taxonKey": 2444339
+  }
+ ]
+}

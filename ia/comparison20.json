@@ -1,0 +1,362 @@
+[
+  {
+    "country": "France",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 4.27113,
+    "predicted": 4.151143011444675,
+    "low": 3.2138326166710316,
+    "high": 5.088453406218318
+  },
+  {
+    "country": "France",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 3.831121,
+    "predicted": 3.714659721847612,
+    "low": 2.8759053930433605,
+    "high": 4.553414050651863
+  },
+  {
+    "country": "Germany",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 7.732785,
+    "predicted": 7.282965903219597,
+    "low": 5.638503251114043,
+    "high": 8.92742855532515
+  },
+  {
+    "country": "Germany",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 6.820877,
+    "predicted": 6.478098764229107,
+    "low": 5.015371680786836,
+    "high": 7.940825847671378
+  },
+  {
+    "country": "United States",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 13.828465,
+    "predicted": 13.219357670142955,
+    "low": 10.23448306517397,
+    "high": 16.204232275111938
+  },
+  {
+    "country": "United States",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 14.500179,
+    "predicted": 13.593352364562698,
+    "low": 10.524031352013113,
+    "high": 16.66267337711228
+  },
+  {
+    "country": "China",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 7.62395,
+    "predicted": 7.761119804116381,
+    "low": 6.008692039660688,
+    "high": 9.513547568572076
+  },
+  {
+    "country": "China",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 8.768821,
+    "predicted": 8.911773783810741,
+    "low": 6.899533256224094,
+    "high": 10.924014311397388
+  },
+  {
+    "country": "India",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 1.724614,
+    "predicted": 1.859615499373693,
+    "low": 1.4397222475537483,
+    "high": 2.279508751193638
+  },
+  {
+    "country": "India",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 2.18832,
+    "predicted": 2.402880503997797,
+    "low": 1.8603203301886457,
+    "high": 2.945440677806948
+  },
+  {
+    "country": "Brazil",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 2.13574,
+    "predicted": 2.104295296524552,
+    "low": 1.6291543896302543,
+    "high": 2.5794362034188496
+  },
+  {
+    "country": "Brazil",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 2.333916,
+    "predicted": 2.4080454954388886,
+    "low": 1.864319088581802,
+    "high": 2.951771902295975
+  },
+  {
+    "country": "Japan",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 8.198854,
+    "predicted": 7.712964688927891,
+    "low": 5.971410144186202,
+    "high": 9.45451923366958
+  },
+  {
+    "country": "Japan",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 7.800306,
+    "predicted": 7.326341411908137,
+    "low": 5.672084754859783,
+    "high": 8.980598068956493
+  },
+  {
+    "country": "United Kingdom",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 4.84416,
+    "predicted": 4.68738241654645,
+    "low": 3.6289914502041087,
+    "high": 5.745773382888792
+  },
+  {
+    "country": "United Kingdom",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 4.599254,
+    "predicted": 4.493380391482312,
+    "low": 3.4787942553273234,
+    "high": 5.5079665276373
+  },
+  {
+    "country": "Italy",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 5.019066,
+    "predicted": 4.892767173616357,
+    "low": 3.7880012047267804,
+    "high": 5.997533142505933
+  },
+  {
+    "country": "Italy",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 4.969378,
+    "predicted": 4.834232457807371,
+    "low": 3.7426833782014493,
+    "high": 5.925781537413292
+  },
+  {
+    "country": "Spain",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 4.392565,
+    "predicted": 4.283841785830614,
+    "low": 3.316568573523884,
+    "high": 5.251114998137344
+  },
+  {
+    "country": "Spain",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 4.39535,
+    "predicted": 4.353359406045382,
+    "low": 3.3703894114626425,
+    "high": 5.336329400628123
+  },
+  {
+    "country": "Canada",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 13.715336,
+    "predicted": 12.947021633411383,
+    "low": 10.023639344509611,
+    "high": 15.870403922313155
+  },
+  {
+    "country": "Canada",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 13.639751,
+    "predicted": 12.702294838297504,
+    "low": 9.834170816409774,
+    "high": 15.570418860185235
+  },
+  {
+    "country": "Australia",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 15.526149,
+    "predicted": 14.650369762432247,
+    "low": 11.342378727734975,
+    "high": 17.95836079712952
+  },
+  {
+    "country": "Australia",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 14.04207,
+    "predicted": 12.844921243995008,
+    "low": 9.944592787747656,
+    "high": 15.745249700242361
+  },
+  {
+    "country": "Mexico",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 3.406161,
+    "predicted": 3.3147583535086276,
+    "low": 2.5663000488102488,
+    "high": 4.063216658207006
+  },
+  {
+    "country": "Mexico",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 3.568726,
+    "predicted": 3.5257721632687495,
+    "low": 2.729667839923541,
+    "high": 4.3218764866139585
+  },
+  {
+    "country": "Indonesia",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 2.266853,
+    "predicted": 2.512330995611084,
+    "low": 1.9450573674065093,
+    "high": 3.0796046238156594
+  },
+  {
+    "country": "Indonesia",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 2.876242,
+    "predicted": 3.1065993451642826,
+    "low": 2.4051424571236804,
+    "high": 3.808056233204885
+  },
+  {
+    "country": "Nigeria",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 0.587016,
+    "predicted": 0.6163500835439898,
+    "low": 0.47718086231199686,
+    "high": 0.7555193047759827
+  },
+  {
+    "country": "Nigeria",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 0.599043,
+    "predicted": 0.654136349169633,
+    "low": 0.5064351502503025,
+    "high": 0.8018375480889636
+  },
+  {
+    "country": "South Africa",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 7.311091,
+    "predicted": 7.094220909445706,
+    "low": 5.492376072274017,
+    "high": 8.696065746617396
+  },
+  {
+    "country": "South Africa",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 7.106492,
+    "predicted": 6.9648171512147385,
+    "low": 5.392191130975702,
+    "high": 8.537443171453775
+  },
+  {
+    "country": "Poland",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 7.911054,
+    "predicted": 7.710345130167344,
+    "low": 5.969382070626048,
+    "high": 9.45130818970864
+  },
+  {
+    "country": "Poland",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 7.438947,
+    "predicted": 7.0704813981453585,
+    "low": 5.473996841418673,
+    "high": 8.666965954872044
+  },
+  {
+    "country": "Sweden",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 3.534538,
+    "predicted": 3.4567680358337625,
+    "low": 2.676244550284019,
+    "high": 4.237291521383506
+  },
+  {
+    "country": "Sweden",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 3.753214,
+    "predicted": 3.7361937795478024,
+    "low": 2.892577152319142,
+    "high": 4.579810406776463
+  },
+  {
+    "country": "Chile",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 4.161566,
+    "predicted": 4.152328478181519,
+    "low": 3.2147504100725945,
+    "high": 5.089906546290443
+  },
+  {
+    "country": "Chile",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 3.840541,
+    "predicted": 3.7805071783936883,
+    "low": 2.9268847746231246,
+    "high": 4.6341295821642525
+  },
+  {
+    "country": "Egypt",
+    "model": "proof",
+    "feature_year": 2020,
+    "current": 2.23894,
+    "predicted": 2.283521701746024,
+    "low": 1.7679122366332187,
+    "high": 2.799131166858829
+  },
+  {
+    "country": "Egypt",
+    "model": "final",
+    "feature_year": 2025,
+    "current": 2.089388,
+    "predicted": 2.124954455185652,
+    "low": 1.6451487983400903,
+    "high": 2.604760112031214
+  }
+]

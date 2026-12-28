@@ -1,0 +1,5 @@
+route=18 km source=osrm stations_candidates=30 corridor=14
+median=1.923500 station_price=1.836000 detour_km=3.642705
+saving=2.6250 detour_cost=0.3883 gain=2.2367
+address=71 RUE DES CHANTIERS, 78000 VERSAILLES
+display: 30 L x (1.9235 - 1.836) = 2.62 EUR; detour 3.64 km x 5.7 L/100 x 1.87 = 0.39 EUR; net 2.24 EUR

@@ -1,0 +1,9 @@
+
+ RUN  v4.1.12 app
+
+
+ Test Files  6 passed (6)
+      Tests  40 passed (40)
+   Start at  18:26:06
+   Duration  369ms (transform 561ms, setup 0ms, import 762ms, tests 122ms, environment 1ms)
+
